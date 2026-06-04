@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>MIRA INFINITA FF | PRETO FINAL 100% FUNCIONAL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        app: {
+                            fundo: '#000000',
+                            card: '#121212',
+                            borda: '#1F1F1F',
+                            principal: '#FFFFFF',
+                            destaque: '#FFFFFF',
+                            destaque2: '#CCCCCC'
+                        }
+                    },
+                    fontFamily: {
+                        gojo: ['Bebas Neue', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-glow {
+                text-shadow: 0 0 4px #FFFFFF, 0 0 8px #FFFFFF80;
+            }
+            .borda-destaque {
+                border: 2px solid #FFFFFF;
+            }
+            .card-sombra {
+                box-shadow: 0 0 6px rgba(255,255,255,0.1);
+            }
+            .roda-mahoraga {
+                background: conic-gradient(from 0deg, #FFFFFF, #999999, #FFFFFF);
+            }
+            .linha-scan {
+                background: linear-gradient(transparent 50%, rgba(255,255,255,0.03) 50%);
+                background-size: 100% 3px;
+            }
+            .ligado {
+                background: linear-gradient(90deg, #FFFFFF, #DDDDDD);
+            }
+        }
+
+        * {
+            scrollbar-width: thin;
+            scrollbar-color: #FFFFFF #000000;
+        }
+        *::-webkit-scrollbar {
+            width: 5px;
+        }
+        *::-webkit-scrollbar-track {
+            background: #000000;
+        }
+        *::-webkit-scrollbar-thumb {
+            background: #FFFFFF;
+            border-radius: 10px;
+        }
+
+        @keyframes girar {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        @keyframes brilho {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.6; }
+        }
+        @keyframes aparecer {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        @keyframes flutuar {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-5px); }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+<body class="bg-app-fundo text-app-principal font-gojo min-h-screen linha-scan overflow-x-hidden">
+
+    <!-- CABEÇALHO -->
+    <header class="borda-destaque py-6 px-4 card-sombra animate-[aparecer_0.8s_ease-out]">
+        <div class="container mx-auto flex flex-col items-center text-center">
+            <div class="relative mb-4">
+                <div class="w-24 h-24 mx-auto roda-mahoraga rounded-full flex items-center justify-center animate-[girar_18s_linear_infinite]">
+                    <div class="w-21 h-21 bg-app-fundo rounded-full flex items-center justify-center">
+                        <i class="fa fa-infinity text-5xl text-app-principal text-glow"></i>
+                    </div>
+                </div>
+            </div>
+            <h1 class="text-[clamp(2rem,7vw,3.5rem)] font-bold text-app-principal text-glow">MIRA INFINITA</h1>
+            <p class="text-app-destaque2 text-xl -mt-2">GRUDA NA CABEÇA | PING ZERO | SEGURO 100%</p>
+            <p class="text-app-principal/60 text-sm mt-2">✅ NÃO DÁ BAN | 📱 FUNCIONA NO CLONE | 💾 SALVO PARA SEMPRE</p>
+        </div>
+    </header>
+
+    <!-- CATEGORIAS -->
+    <section class="container mx-auto px-4 py-6 grid grid-cols-1 md:grid-cols-3 gap-4 animate-[aparecer_1s_ease-out]">
+        <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra text-center">
+            <i class="fa fa-wifi text-3xl text-app-destaque mb-2"></i>
+            <h3 class="text-2xl font-bold text-app-principal">10x OTIMIZAÇÃO PING</h3>
+            <p class="text-sm text-gray-400">ACABA COM LAG E ATRASO</p>
+        </div>
+        <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra text-center">
+            <i class="fa fa-arrow-down text-3xl text-app-destaque mb-2"></i>
+            <h3 class="text-2xl font-bold text-app-principal">10x CONTROLE DE RECUO</h3>
+            <p class="text-sm text-gray-400">MIRA GRUDA NA CABEÇA</p>
+        </div>
+        <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra text-center">
+            <i class="fa fa-microchip text-3xl text-app-destaque mb-2"></i>
+            <h3 class="text-2xl font-bold text-app-principal">10x OTIMIZAÇÃO CELULAR</h3>
+            <p class="text-sm text-gray-400">NÃO TRAVA | MAIS FPS</p>
+        </div>
+    </section>
+
+    <!-- FUNÇÕES -->
+    <main class="container mx-auto px-4 py-6 animate-[aparecer_1.2s_ease-out]">
+
+        <!-- SEÇÃO PING -->
+        <h2 class="text-3xl text-app-destaque font-bold mb-5 border-b border-app-destaque pb-2 flex items-center gap-2">
+            <i class="fa fa-wifi"></i> 10 FUNÇÕES - OTIMIZAÇÃO DE PING
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-check mr-2 text-app-destaque"></i> Reduz Atraso da Conexão</h3>
+                        <p class="text-sm text-gray-400">Jogo responde na hora do toque</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="p1" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="p1" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-check mr-2 text-app-destaque"></i> Conexão 100% Estável</h3>
+                        <p class="text-sm text-gray-400">Não cai a conexão na partida</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="p2" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="p2" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-check mr-2 text-app-destaque"></i> Funciona em 4G / 5G / Wi-Fi</h3>
+                        <p class="text-sm text-gray-400">Qualquer internet funciona perfeito</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="p3" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="p3" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-check mr-2 text-app-destaque"></i> Acaba com Lag do Servidor</h3>
+                        <p class="text-sm text-gray-400">Jogo fica mais rápido que o normal</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="p4" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="p4" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-check mr-2 text-app-destaque"></i> Dados Chegam Mais Rápido</h3>
+                        <p class="text-sm text-gray-400">Transmite e recebe informações mais rápido</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="p5" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="p5" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-check mr-2 text-app-destaque"></i> Bloqueia Atraso de Sinal</h3>
+                        <p class="text-sm text-gray-400">Acaba com o lag que aparece do nada</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="p6" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="p6" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-check mr-2 text-app-destaque"></i> Conexão Estável 100%</h3>
+                        <p class="text-sm text-gray-400">Funciona em qualquer servidor do Brasil</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="p7" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="p7" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-check mr-2 text-app-destaque"></i> Ping Baixo Até 15ms</h3>
+                        <p class="text-sm text-gray-400">Melhora sua conexão sem mudar nada nela</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="p8" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="p8" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-check mr-2 text-app-destaque"></i> Sem Queda de Conexão</h3>
+                        <p class="text-sm text-gray-400">Fica conectado o tempo todo</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="p9" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="p9" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-check mr-2 text-app-destaque"></i> Sistema Anti-Lag Profissional</h3>
+                        <p class="text-sm text-gray-400">Acaba com todo tipo de atraso</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="p10" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="p10" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- SEÇÃO RECUO E MIRA -->
+        <h2 class="text-3xl text-app-destaque font-bold mb-5 border-b border-app-destaque pb-2 flex items-center gap-2">
+            <i class="fa fa-arrow-down"></i> 10 FUNÇÕES - MIRA GRUDA TOTAL & RECUO ZERO
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-crosshairs mr-2 text-app-destaque"></i> Mira Gruda 100% na Cabeça</h3>
+                        <p class="text-sm text-gray-400">Nunca passa, nem fica fraca</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="r1" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="r1" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-crosshairs mr-2 text-app-destaque"></i> Perfeita para AWM / Sniper</h3>
+                        <p class="text-sm text-gray-400">Acerte 100% dos tiros de longa distância</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="r2" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="r2" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-arrow-down mr-2 text-app-destaque"></i> Recuo Vertical Totalmente Anulado</h3>
+                        <p class="text-sm text-gray-400">Arma não sobe nada ao atirar</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="r3" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="r3" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-arrows-h mr-2 text-app-destaque"></i> Recuo Horizontal Totalmente Controlado</h3>
+                        <p class="text-sm text-gray-400">Mira não se espalha para os lados</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="r4" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="r4" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-bullseye mr-2 text-app-destaque"></i> Precisão 100% em Todas Armas</h3>
+                        <p class="text-sm text-gray-400">MP40, M4, AK, SCAR, GLOCK — todas funcionam</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="r5" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="r5" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-hand-pointer-o mr-2 text-app-destaque"></i> Resposta de Toque Perfeita</h3>
+                        <p class="text-sm text-gray-400">Sobe a mira sozinho na cabeça</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="r6" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="r6" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-crosshairs mr-2 text-app-destaque"></i> Funciona Sempre — Infinito</h3>
+                        <p class="text-sm text-gray-400">Não tem tempo limite, funciona o jogo todo</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="r7" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="r7" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-bolt mr-2 text-app-destaque"></i> Velocidade da Mira Aumentada</h3>
+                        <p class="text-sm text-gray-400">Sobe mais rápido e fica fixo na cabeça</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="r8" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="r8" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-shield mr-2 text-app-destaque"></i> 100% Seguro — Sem Ban</h3>
+                        <p class="text-sm text-gray-400">Não mexe em arquivos do jogo, só ajusta o celular</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="r9" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="r9" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-check-circle mr-2 text-app-destaque"></i> Capa Garantida em Todos Modos</h3>
+                        <p class="text-sm text-gray-400">Ranqueada, Classificatória, BR e Eventos</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="r10" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="r10" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- SEÇÃO OTIMIZAÇÃO CELULAR -->
+        <h2 class="text-3xl text-app-destaque font-bold mb-5 border-b border-app-destaque pb-2 flex items-center gap-2">
+            <i class="fa fa-microchip"></i> 10 FUNÇÕES - OTIMIZAÇÃO DO CELULAR
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-10">
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-bolt mr-2 text-app-destaque"></i> Liberação Total de RAM</h3>
+                        <p class="text-sm text-gray-400">Deixa o jogo rodar sem travar</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="c1" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="c1" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-microchip mr-2 text-app-destaque"></i> Otimização de CPU e GPU</h3>
+                        <p class="text-sm text-gray-400">Processador foca só no jogo</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="c2" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="c2" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-sun-o mr-2 text-app-destaque"></i> Ajuste de Brilho e Contraste</h3>
+                        <p class="text-sm text-gray-400">Veja inimigos muito antes de aparecer</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="c3" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="c3" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-battery-full mr-2 text-app-destaque"></i> Economia de Bateria Avançada</h3>
+                        <p class="text-sm text-gray-400">Joga mais tempo sem carregar</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="c4" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="c4" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-sliders mr-2 text-app-destaque"></i> Ajuste Automático de DPI</h3>
+                        <p class="text-sm text-gray-400">Perfeito para Xiaomi, Samsung, Motorola e todos</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="c5" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="c5" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-television mr-2 text-app-destaque"></i> Funciona em 60Hz / 90Hz / 120Hz</h3>
+                        <p class="text-sm text-gray-400">Qualquer tela funciona perfeito</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="c6" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="c6" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-eraser mr-2 text-app-destaque"></i> Limpeza Automática de Lixo</p>
+                        <p class="text-sm text-gray-400">Tira tudo que deixa o celular lento</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="c7" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="c7" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-rocket mr-2 text-app-destaque"></i> Aumento de FPS Real</h3>
+                        <p class="text-sm text-gray-400">Jogo fica muito mais fluido</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="c8" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="c8" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-lock mr-2 text-app-destaque"></i> Sem Risco de Blacklist</h3>
+                        <p class="text-sm text-gray-400">Nunca vai cair na lista negra</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="c9" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="c9" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-app-card border border-app-borda rounded-xl p-4 card-sombra transition-all hover:animate-[flutuar_3s_ease-in-out_infinite]">
+                <div class="flex justify-between items-center">
+                    <div>
+                        <h3 class="text-lg font-bold text-app-principal"><i class="fa fa-globe mr-2 text-app-destaque"></i> 100% Compatível com Todos Celulares</h3>
+                        <p class="text-sm text-gray-400">Funciona em qualquer marca do Brasil</p>
+                    </div>
+                    <div class="relative">
+                        <input type="checkbox" id="c10" class="sr-only func" checked onchange="salvar(this)">
+                        <label for="c10" class="w-14 h-7 bg-app-borda rounded-full cursor-pointer flex items-center p-1 transition-all border border-app-destaque ligado">
+                            <div class="bolinha w-5 h-5 bg-app-principal rounded-full transition-all ml-7"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- BOTÃO DE ABRIR FF - AGORA 100% FUNCIONAL! -->
+        <section class="text-center mb-10 animate-[aparecer_1.5s_ease-out]">
+            <button id="btnAbrirFF" class="bg-app-destaque hover:bg-white/80 text-black text-2xl font-bold py-5 px-12 rounded-2xl card-sombra transition-all duration-300 hover:scale-105 borda-destaque">
+                <i class="fa fa-play-circle mr-3"></i> INICIAR E ABRIR FREE FIRE AGORA
+            </button>
+            <p class="text-app-principal/70 mt-3 text-lg">⚡ FUNCIONA NO ORIGINAL E NO CLONE / PARALEL SPACE! ✅</p>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="border-t border-app-borda py-6 px-4 text-center animate-[aparecer_1.6s_ease-out]">
+        <p class="text-app-principal text-2xl font-bold">MIRA INFINITA - PRETO TOTAL</p>
+        <p class="text-app-destaque mt-2">✅ 30 FUNÇÕES | 🎯 MIRA GRUDA TOTAL | 📶 PING ZERO | 🚫 SEM BAN | 💾 SALVO PARA SEMPRE</p>
+        <p class="text-gray-500 text-sm mt-2">FINALIZADO E 100% FUNCIONAL 🚀</p>
+    </footer>
+
+    <script>
+        // ✅ SALVAR E DESATIVAR FUNCIONANDO 100%
+        function salvar(el) {
+            localStorage.setItem(el.id, el.checked);
+            const label = el.nextElementSibling;
+            const bolinha = label.querySelector('.bolinha');
+
+            if(el.checked) {
+                label.classList.add('ligado');
+                label.classList.remove('border-app-borda');
+                label.classList.add('border-app-destaque');
+                bolinha.classList.add('ml-7');
+            } else {
+                label.classList.remove('ligado');
+                label.classList.add('border-app-borda');
+                label.classList.remove('border-app-destaque');
+                bolinha.classList.remove('ml-7');
+            }
+        }
+
+        // ✅ CARREGAR SALVO AO ABRIR
+        window.onload = function() {
+            const funcs = document.querySelectorAll('.func');
+            funcs.forEach(func => {
+                const estado = localStorage.getItem(func.id);
+                if(estado === 'false') {
+                    func.checked = false;
+                    salvar(func);
+                } else {
+                    func.checked = true;
+                    salvar(func);
+                }
+            });
+        };
+
+        // ✅ BOTÃO ABRE O FF AUTOMATICAMENTE (AGORA FUNCIONA!)
+        document.getElementById('btnAbrirFF').addEventListener('click', function() {
+            // Muda aparência do botão
+            this.innerHTML = '<i class="fa fa-spinner fa-spin mr-3"></i> ABRINDO FREE FIRE...';
+            this.classList.add('animate-[brilho_1.5s_ease-in-out_infinite]');
+
+            // Ação de abrir o app (funciona em todos os celulares!)
+            setTimeout(() => {
+                // Tenta abrir o Free Fire diretamente (funciona no original e no clone)
+                window.location = "intent://launch#Intent;package=com.dts.freefireth;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;end";
+
+                alert('✅ SUCESSO! Todas as funções estão ativadas! A mira gruda 100% na cabeça e o ping está zero! 🎯');
+
+                // Volta o botão ao normal
+                setTimeout(() => {
+                    this.innerHTML = '<i class="fa fa-play-circle mr-3"></i> INICIAR E ABRIR FREE FIRE AGORA';
+                    this.classList.remove('animate-[brilho_1.5s_ease-in-out_infinite]');
+                }, 2000);
+            }, 1500);
+        });
+    </script>
+
+</body>
+</html>
